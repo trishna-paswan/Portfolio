@@ -20,7 +20,7 @@ A futuristic AI & Full Stack Developer portfolio built to showcase projects, ski
 
 ---
 
-# ⚙️ Installation
+# ⚙️ Installation 
 
 Clone the repository:
 
