@@ -1,4 +1,4 @@
-# 🚀 Trishna Paswan — Developer Portfolio
+# 🚀 Trishna Paswan — Developer Portfolio 
 
 A futuristic AI & Full Stack Developer portfolio built to showcase projects, skills, and automation-focused applications with a modern cyber-themed UI.
 
