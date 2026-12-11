@@ -5,9 +5,9 @@ export const portfolioData = {
     location: "Greater Noida, India",
     education: "B.Tech in Computer Science & Engineering, Bennett University (2024–2028)",
     mission:
-      "Building practical AI-powered products and full-stack systems through software engineering, automation, and machine learning.",
+      "Building practical AI-powered products and full-stack applications through software engineering, automation, and machine learning.",
     email: "trishnapaswan.dev@gmail.com",
-    github: "https://github.com/trishna-paswan",
+    github: "https://github.com/TrishnaPaswan",
     linkedin: "https://linkedin.com/in/trishna-paswan",
     leetcode: "https://leetcode.com/TrishnaPaswan",
     resume:
@@ -22,9 +22,9 @@ export const portfolioData = {
       period: "Jun 2026 – Aug 2026",
       type: "Stipend-Based Internship",
       description:
-        "Worked on business-process automation and software integrations using the Zoho ecosystem.",
+        "Worked on business-process automation, software integrations, and workflow optimization using the Zoho ecosystem.",
       highlights: [
-        "Worked with Zoho Books and Zoho CRM workflows.",
+        "Worked with Zoho Books and Zoho CRM.",
         "Contributed to API integrations and process optimization.",
         "Worked on Zoho Campaigns and Tally-to-Zoho automation workflows.",
       ],
@@ -37,17 +37,17 @@ export const portfolioData = {
       period: "Jun 2026 – Sep 2026",
       type: "Stipend-Based Internship",
       description:
-        "Created AI-generated video content for social platforms, with a focus on content strategy and audience engagement.",
+        "Created AI-generated video content for social platforms, focusing on creative content strategy and audience engagement.",
       highlights: [
-        "Produced AI-assisted short-form video content.",
-        "Explored content formats and creative approaches for audience engagement.",
+        "Created AI-assisted short-form video content.",
+        "Explored creative formats and content strategies for audience engagement.",
         "Contributed to improving content visibility through AI-enabled workflows.",
       ],
       technologies: ["Generative AI", "AI Video Tools", "Content Strategy"],
     },
     {
       id: 3,
-      role: "Research Intern – AI & Python",
+      role: "AI & Python Research Intern",
       organization: "NIT Delhi",
       period: "Jun 2026",
       type: "Research Internship",
@@ -80,7 +80,7 @@ export const portfolioData = {
         { label: "Parsing Rate", value: "850 doc/min" },
         { label: "ATS Matching", value: "Cosine Similarity" },
       ],
-      github: "https://github.com/trishna-paswan/OmniAI",
+      github: "https://github.com/TrishnaPaswan/OmniAI",
       telemetry: {
         endpoint: "/api/v1/extract",
         responseTime: "340ms",
