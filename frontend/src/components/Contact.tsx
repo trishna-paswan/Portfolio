@@ -23,14 +23,14 @@ export default function Contact() {
     {
       name: "GITHUB_REPO",
       value: "github.com/TrishnaPaswan",
-      url: "https://github.com/TrishnaPaswan",
+      url: "https://github.com/trishna-paswan",
       icon: <FaGithub className="w-5 h-5" />,
       detail: "SOURCE_CODE: PUBLIC",
     },
     {
       name: "ALGO_SANDBOX",
       value: "leetcode.com/TrishnaPaswan",
-      url: "https://leetcode.com/TrishnaPaswan",
+      url: "https://leetcode.com/trishna-paswan",
       icon: <Code className="w-5 h-5" />,
       detail: "COMPETITIVE_LOGS: SYNCHED",
     },
